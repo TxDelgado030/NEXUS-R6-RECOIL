@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
+
+@theme {
+  --color-canvas: #16191d;
+  --color-panel: #1d2126;
+  --color-raised: #272c33;
+  --color-line: #363d47;
+  --color-ink: #e9edf2;
+  --color-muted: #9ca7b5;
+  --color-volt: #2f7dff;
+  --color-volt-soft: #7fb0ff;
+  --color-ok: #45cf92;
+  --color-warn: #f2b84b;
+  --color-bad: #ff7a78;
+  --font-sans: "Archivo Variable", "Segoe UI", sans-serif;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-canvas text-ink font-sans text-[15px] antialiased;
+    font-feature-settings: "tnum";
+  }
+  button, select, summary, [role="button"] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-volt-soft); outline-offset: 2px; }
+  * { scrollbar-width: thin; scrollbar-color: var(--color-line) transparent; }
+}
+
+/* Títulos largos: a única voz "alta" da interface. */
+@utility wide { font-stretch: 122%; font-weight: 680; letter-spacing: -0.01em; }
+
+@utility btn {
+  @apply inline-flex h-9 items-center justify-center gap-2 rounded-md px-3.5 text-sm font-medium whitespace-nowrap transition-colors duration-150 disabled:opacity-45;
+}
+@utility btn-main { @apply bg-[#1f69e6] text-white enabled:hover:bg-volt; }
+@utility btn-quiet { @apply border border-line text-ink enabled:hover:bg-raised; }
+@utility btn-bad { @apply border border-bad/50 text-bad enabled:hover:bg-bad/10; }
+@utility btn-icon { @apply size-9 px-0; }
+
+@utility field {
+  @apply h-9 w-full rounded-md border border-line bg-canvas px-3 text-ink placeholder:text-muted/75 transition-colors hover:border-muted/60 focus:border-volt focus:outline-none aria-invalid:border-bad;
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes appear { from { opacity: 0; } }
+.toast { animation: rise 0.2s var(--ease-out); }
+dialog[open] { animation: rise 0.2s var(--ease-out); }
+dialog::backdrop { background: rgb(8 10 12 / 0.65); animation: appear 0.2s; }
+.page { animation: appear 0.18s var(--ease-out); }
+.plane-dot { transition: cx 0.25s var(--ease-out), cy 0.25s var(--ease-out); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after, ::backdrop { animation: none !important; transition: none !important; }
+}
+.still *, .still ::before, .still ::after, .still ::backdrop {
+  animation: none !important; transition: none !important;
+}

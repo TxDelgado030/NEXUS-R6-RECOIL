@@ -1,0 +1,4 @@
+# Só para treinar o modelo YOLO (instala o PyTorch, cerca de 2 GB ou mais).
+ultralytics>=8.3
+onnx>=1.16
+onnxslim>=0.1

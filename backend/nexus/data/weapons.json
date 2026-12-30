@@ -1,0 +1,1013 @@
+{
+ "game_version": "Y11S4 (Operation Vital Signal, dezembro de 2026)",
+ "categories": [
+  "Rifle de assalto",
+  "Submetralhadora",
+  "Metralhadora leve",
+  "Fuzil DMR",
+  "Sniper",
+  "Escopeta",
+  "Pistola automática",
+  "Pistola"
+ ],
+ "weapons": [
+  {
+   "name": "416-C Carbine",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Jäger"
+   ]
+  },
+  {
+   "name": "552 Commando",
+   "category": "Rifle de assalto",
+   "operators": [
+    "IQ",
+    "Grim"
+   ]
+  },
+  {
+   "name": "556xi",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Thermite",
+    "Osa"
+   ]
+  },
+  {
+   "name": "AK-12",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Fuze",
+    "Ace"
+   ]
+  },
+  {
+   "name": "AK-74M",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Nomad",
+    "Deimos"
+   ]
+  },
+  {
+   "name": "AR33",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Thatcher",
+    "Flores"
+   ]
+  },
+  {
+   "name": "ARX200",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Nomad",
+    "Iana"
+   ]
+  },
+  {
+   "name": "AUG A2",
+   "category": "Rifle de assalto",
+   "operators": [
+    "IQ",
+    "Wamai"
+   ]
+  },
+  {
+   "name": "C7E",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Jackal"
+   ]
+  },
+  {
+   "name": "C8-SFW",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Buck"
+   ]
+  },
+  {
+   "name": "Commando 9",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Sentry",
+    "Mozzie",
+    "Noor"
+   ]
+  },
+  {
+   "name": "F2",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Twitch",
+    "Solid Snake"
+   ]
+  },
+  {
+   "name": "F90",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Gridlock"
+   ]
+  },
+  {
+   "name": "G36C",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Ash",
+    "Iana"
+   ]
+  },
+  {
+   "name": "L85A2",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Sledge",
+    "Thatcher"
+   ]
+  },
+  {
+   "name": "M4",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Striker",
+    "Maverick"
+   ]
+  },
+  {
+   "name": "M762",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Zofia"
+   ]
+  },
+  {
+   "name": "Mk17 CQB",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Blackbeard"
+   ]
+  },
+  {
+   "name": "PARA-308",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Capitão",
+    "Brava"
+   ]
+  },
+  {
+   "name": "PCX-33",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Skopós"
+   ]
+  },
+  {
+   "name": "POF-9",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Sens"
+   ]
+  },
+  {
+   "name": "R4-C",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Ash",
+    "Ram"
+   ]
+  },
+  {
+   "name": "SC3000K",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Zero"
+   ]
+  },
+  {
+   "name": "Spear .308",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Finka",
+    "Thunderbird"
+   ]
+  },
+  {
+   "name": "Type-89",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Hibana"
+   ]
+  },
+  {
+   "name": "V308",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Lion"
+   ]
+  },
+  {
+   "name": "XK23",
+   "category": "Rifle de assalto",
+   "operators": [
+    "Dokkaebi",
+    "Rauora",
+    "Sens"
+   ]
+  },
+  {
+   "name": "9mm C1",
+   "category": "Submetralhadora",
+   "operators": [
+    "Frost"
+   ]
+  },
+  {
+   "name": "9x19VSN",
+   "category": "Submetralhadora",
+   "operators": [
+    "Kapkan",
+    "Tachanka",
+    "Azami"
+   ]
+  },
+  {
+   "name": "AUG A3",
+   "category": "Submetralhadora",
+   "operators": [
+    "Kaid"
+   ]
+  },
+  {
+   "name": "FMG-9",
+   "category": "Submetralhadora",
+   "operators": [
+    "Nøkk",
+    "Smoke",
+    "Denari"
+   ]
+  },
+  {
+   "name": "K1A",
+   "category": "Submetralhadora",
+   "operators": [
+    "Vigil"
+   ]
+  },
+  {
+   "name": "M12",
+   "category": "Submetralhadora",
+   "operators": [
+    "Caveira"
+   ]
+  },
+  {
+   "name": "MBZ-19",
+   "category": "Submetralhadora",
+   "operators": [
+    "Warden",
+    "Thunderbird",
+    "Jäger"
+   ]
+  },
+  {
+   "name": "MP5",
+   "category": "Submetralhadora",
+   "operators": [
+    "Doc",
+    "Rook",
+    "Melusi"
+   ]
+  },
+  {
+   "name": "MP5K",
+   "category": "Submetralhadora",
+   "operators": [
+    "Mute",
+    "Wamai"
+   ]
+  },
+  {
+   "name": "MP5SD",
+   "category": "Submetralhadora",
+   "operators": [
+    "Echo"
+   ]
+  },
+  {
+   "name": "MP7",
+   "category": "Submetralhadora",
+   "operators": [
+    "Zero",
+    "Bandit",
+    "Fenrir"
+   ]
+  },
+  {
+   "name": "MPX",
+   "category": "Submetralhadora",
+   "operators": [
+    "Valkyrie",
+    "Warden",
+    "Tubarão"
+   ]
+  },
+  {
+   "name": "Mx4 Storm",
+   "category": "Submetralhadora",
+   "operators": [
+    "Alibi"
+   ]
+  },
+  {
+   "name": "P10 RONI",
+   "category": "Submetralhadora",
+   "operators": [
+    "Mozzie",
+    "Aruni"
+   ]
+  },
+  {
+   "name": "P90",
+   "category": "Submetralhadora",
+   "operators": [
+    "Doc",
+    "Rook",
+    "Solis"
+   ]
+  },
+  {
+   "name": "PDW9",
+   "category": "Submetralhadora",
+   "operators": [
+    "Jackal",
+    "Osa"
+   ]
+  },
+  {
+   "name": "Scorpion EVO 3 A1",
+   "category": "Submetralhadora",
+   "operators": [
+    "Ela",
+    "Denari"
+   ]
+  },
+  {
+   "name": "T-5 SMG",
+   "category": "Submetralhadora",
+   "operators": [
+    "Lesion",
+    "Oryx"
+   ]
+  },
+  {
+   "name": "UMP45",
+   "category": "Submetralhadora",
+   "operators": [
+    "Castle",
+    "Pulse"
+   ]
+  },
+  {
+   "name": "UZK50Gi",
+   "category": "Submetralhadora",
+   "operators": [
+    "Thorn"
+   ]
+  },
+  {
+   "name": "Vector .45 ACP",
+   "category": "Submetralhadora",
+   "operators": [
+    "Mira",
+    "Goyo"
+   ]
+  },
+  {
+   "name": "6P41",
+   "category": "Metralhadora leve",
+   "operators": [
+    "Fuze",
+    "Finka"
+   ]
+  },
+  {
+   "name": "ALDA 5.56",
+   "category": "Metralhadora leve",
+   "operators": [
+    "Maestro",
+    "Noor"
+   ]
+  },
+  {
+   "name": "DP27",
+   "category": "Metralhadora leve",
+   "operators": [
+    "Tachanka"
+   ]
+  },
+  {
+   "name": "G8A1",
+   "category": "Metralhadora leve",
+   "operators": [
+    "IQ",
+    "Amaru"
+   ]
+  },
+  {
+   "name": "LMG-E",
+   "category": "Metralhadora leve",
+   "operators": [
+    "Zofia",
+    "Ram"
+   ]
+  },
+  {
+   "name": "M249",
+   "category": "Metralhadora leve",
+   "operators": [
+    "Striker",
+    "Capitão",
+    "Rauora"
+   ]
+  },
+  {
+   "name": "M249 SAW",
+   "category": "Metralhadora leve",
+   "operators": [
+    "Gridlock"
+   ]
+  },
+  {
+   "name": "T-95 LSW",
+   "category": "Metralhadora leve",
+   "operators": [
+    "Ying",
+    "Flores"
+   ]
+  },
+  {
+   "name": "417",
+   "category": "Fuzil DMR",
+   "operators": [
+    "Twitch",
+    "Lion",
+    "Sens",
+    "Rauora"
+   ]
+  },
+  {
+   "name": "AR-15.50",
+   "category": "Fuzil DMR",
+   "operators": [
+    "Maverick",
+    "Tubarão"
+   ]
+  },
+  {
+   "name": "CAMRS",
+   "category": "Fuzil DMR",
+   "operators": [
+    "Buck",
+    "Brava"
+   ]
+  },
+  {
+   "name": "Mk 14 EBR",
+   "category": "Fuzil DMR",
+   "operators": [
+    "Dokkaebi",
+    "Aruni"
+   ]
+  },
+  {
+   "name": "PMR90A2",
+   "category": "Fuzil DMR",
+   "operators": [
+    "Thatcher",
+    "Capitão",
+    "Hibana",
+    "Nøkk",
+    "Solid Snake"
+   ]
+  },
+  {
+   "name": "SR-25",
+   "category": "Fuzil DMR",
+   "operators": [
+    "Blackbeard",
+    "Flores",
+    "Striker"
+   ]
+  },
+  {
+   "name": "CSRX 300",
+   "category": "Sniper",
+   "operators": [
+    "Kali"
+   ]
+  },
+  {
+   "name": "OTs-03",
+   "category": "Sniper",
+   "operators": [
+    "Glaz"
+   ]
+  },
+  {
+   "name": "ACS12",
+   "category": "Escopeta",
+   "operators": [
+    "Maestro",
+    "Alibi",
+    "Azami"
+   ]
+  },
+  {
+   "name": "BOSG.12.2",
+   "category": "Escopeta",
+   "operators": [
+    "Dokkaebi",
+    "Vigil"
+   ]
+  },
+  {
+   "name": "FO-12",
+   "category": "Escopeta",
+   "operators": [
+    "Ela"
+   ]
+  },
+  {
+   "name": "Glaive-12",
+   "category": "Escopeta",
+   "operators": [
+    "Denari",
+    "Valkyrie"
+   ]
+  },
+  {
+   "name": "ITA12L",
+   "category": "Escopeta",
+   "operators": [
+    "Jackal",
+    "Mira",
+    "Solis"
+   ]
+  },
+  {
+   "name": "ITA12S",
+   "category": "Escopeta",
+   "operators": [
+    "Jackal",
+    "Amaru",
+    "Frost",
+    "Mira",
+    "Thunderbird",
+    "Striker",
+    "Melusi"
+   ]
+  },
+  {
+   "name": "M1014",
+   "category": "Escopeta",
+   "operators": [
+    "Thermite",
+    "Ace",
+    "Castle",
+    "Pulse"
+   ]
+  },
+  {
+   "name": "M590A1",
+   "category": "Escopeta",
+   "operators": [
+    "Sledge",
+    "Thatcher",
+    "Deimos",
+    "Smoke",
+    "Mute",
+    "Warden"
+   ]
+  },
+  {
+   "name": "M870",
+   "category": "Escopeta",
+   "operators": [
+    "Sentry",
+    "Jäger",
+    "Bandit",
+    "Thorn"
+   ]
+  },
+  {
+   "name": "SASG-12",
+   "category": "Escopeta",
+   "operators": [
+    "Finka",
+    "Kapkan",
+    "Fenrir"
+   ]
+  },
+  {
+   "name": "SG-CQB",
+   "category": "Escopeta",
+   "operators": [
+    "Twitch",
+    "Lion",
+    "Grim",
+    "Doc",
+    "Rook"
+   ]
+  },
+  {
+   "name": "SIX12",
+   "category": "Escopeta",
+   "operators": [
+    "Ying"
+   ]
+  },
+  {
+   "name": "SIX12 SD",
+   "category": "Escopeta",
+   "operators": [
+    "Nøkk",
+    "Lesion"
+   ]
+  },
+  {
+   "name": "SPAS-12",
+   "category": "Escopeta",
+   "operators": [
+    "Valkyrie",
+    "Oryx"
+   ]
+  },
+  {
+   "name": "SPAS-15",
+   "category": "Escopeta",
+   "operators": [
+    "Caveira",
+    "Thunderbird"
+   ]
+  },
+  {
+   "name": "Super 90",
+   "category": "Escopeta",
+   "operators": [
+    "Frost",
+    "Melusi"
+   ]
+  },
+  {
+   "name": "Super Shorty",
+   "category": "Escopeta",
+   "operators": [
+    "Gridlock",
+    "Brava",
+    "Sentry",
+    "Castle",
+    "Lesion",
+    "Clash",
+    "Wamai",
+    "Mozzie"
+   ]
+  },
+  {
+   "name": "SuperNova",
+   "category": "Escopeta",
+   "operators": [
+    "Hibana",
+    "Amaru",
+    "Echo"
+   ]
+  },
+  {
+   "name": "TCSG12",
+   "category": "Escopeta",
+   "operators": [
+    "Kaid",
+    "Goyo",
+    "Sentry"
+   ]
+  },
+  {
+   "name": "Bearing 9",
+   "category": "Pistola automática",
+   "operators": [
+    "Glaz",
+    "Hibana",
+    "Tachanka",
+    "Echo",
+    "Thunderbird"
+   ]
+  },
+  {
+   "name": "C75 Auto",
+   "category": "Pistola automática",
+   "operators": [
+    "Dokkaebi",
+    "Kali",
+    "Sentry",
+    "Vigil",
+    "Thorn"
+   ]
+  },
+  {
+   "name": "Reaper Mk2",
+   "category": "Pistola automática",
+   "operators": [
+    "Rauora",
+    "Sledge",
+    "Oryx",
+    "Pulse",
+    "Ying",
+    "Rook",
+    "Maverick"
+   ]
+  },
+  {
+   "name": "SMG-11",
+   "category": "Pistola automática",
+   "operators": [
+    "Amaru",
+    "Smoke",
+    "Mute",
+    "Solis"
+   ]
+  },
+  {
+   "name": "SMG-12",
+   "category": "Pistola automática",
+   "operators": [
+    "Dokkaebi",
+    "Vigil",
+    "Warden"
+   ]
+  },
+  {
+   "name": "SPSMG9",
+   "category": "Pistola automática",
+   "operators": [
+    "Kali",
+    "Clash"
+   ]
+  },
+  {
+   "name": ".44 Mag Semi-Auto",
+   "category": "Pistola",
+   "operators": [
+    "Nomad",
+    "Kaid"
+   ]
+  },
+  {
+   "name": ".44 Vendetta",
+   "category": "Pistola",
+   "operators": [
+    "Deimos"
+   ]
+  },
+  {
+   "name": "1911 TACOPS",
+   "category": "Pistola",
+   "operators": [
+    "Maverick",
+    "Thorn",
+    "Noor"
+   ]
+  },
+  {
+   "name": "5.7 USG",
+   "category": "Pistola",
+   "operators": [
+    "Striker",
+    "Ash",
+    "Thermite",
+    "Nøkk",
+    "Zero",
+    "Castle",
+    "Pulse",
+    "Fenrir"
+   ]
+  },
+  {
+   "name": "Bailiff 410",
+   "category": "Pistola",
+   "operators": [
+    "Grim",
+    "Doc",
+    "Maestro",
+    "Alibi",
+    "Oryx",
+    "Noor"
+   ]
+  },
+  {
+   "name": "D-50",
+   "category": "Pistola",
+   "operators": [
+    "Nøkk",
+    "Valkyrie",
+    "Azami"
+   ]
+  },
+  {
+   "name": "Gonne-6",
+   "category": "Pistola",
+   "operators": [
+    "Glaz",
+    "Capitão",
+    "Dokkaebi",
+    "Amaru",
+    "Iana",
+    "Zero"
+   ]
+  },
+  {
+   "name": "GSh-18",
+   "category": "Pistola",
+   "operators": [
+    "Fuze",
+    "Finka",
+    "Flores",
+    "Kapkan",
+    "Tachanka",
+    "Rauora"
+   ]
+  },
+  {
+   "name": "Keratos .357",
+   "category": "Pistola",
+   "operators": [
+    "Maestro",
+    "Alibi",
+    "Wamai",
+    "Banshee"
+   ]
+  },
+  {
+   "name": "LFP586",
+   "category": "Pistola",
+   "operators": [
+    "Twitch",
+    "Montagne",
+    "Lion",
+    "Doc",
+    "Rook",
+    "Kaid"
+   ]
+  },
+  {
+   "name": "Luison",
+   "category": "Pistola",
+   "operators": [
+    "Caveira"
+   ]
+  },
+  {
+   "name": "M45 MEUSOC",
+   "category": "Pistola",
+   "operators": [
+    "Ash",
+    "Thermite",
+    "Castle",
+    "Pulse"
+   ]
+  },
+  {
+   "name": "Mk1 9mm",
+   "category": "Pistola",
+   "operators": [
+    "Buck",
+    "Iana",
+    "Ram",
+    "Frost"
+   ]
+  },
+  {
+   "name": "P-10C",
+   "category": "Pistola",
+   "operators": [
+    "Clash",
+    "Warden",
+    "Jäger"
+   ]
+  },
+  {
+   "name": "P12",
+   "category": "Pistola",
+   "operators": [
+    "Blitz",
+    "IQ",
+    "Jäger",
+    "Bandit",
+    "Wamai"
+   ]
+  },
+  {
+   "name": "P226 Mk 25",
+   "category": "Pistola",
+   "operators": [
+    "Sledge",
+    "Thatcher",
+    "Kali",
+    "Smoke",
+    "Mute",
+    "Tubarão",
+    "Denari"
+   ]
+  },
+  {
+   "name": "P229",
+   "category": "Pistola",
+   "operators": [
+    "Hibana",
+    "Grim",
+    "Echo",
+    "Goyo",
+    "Skopós"
+   ]
+  },
+  {
+   "name": "P9",
+   "category": "Pistola",
+   "operators": [
+    "Twitch",
+    "Montagne",
+    "Lion",
+    "Ace",
+    "Doc",
+    "Rook"
+   ]
+  },
+  {
+   "name": "PMM",
+   "category": "Pistola",
+   "operators": [
+    "Glaz",
+    "Fuze",
+    "Finka",
+    "Osa",
+    "Kapkan",
+    "Tachanka"
+   ]
+  },
+  {
+   "name": "PRB92",
+   "category": "Pistola",
+   "operators": [
+    "Capitão",
+    "Nomad",
+    "Aruni"
+   ]
+  },
+  {
+   "name": "Q-929",
+   "category": "Pistola",
+   "operators": [
+    "Ying",
+    "Lesion",
+    "Thunderbird"
+   ]
+  },
+  {
+   "name": "RG15",
+   "category": "Pistola",
+   "operators": [
+    "Zofia",
+    "Ela",
+    "Melusi"
+   ]
+  },
+  {
+   "name": "SDP 9mm",
+   "category": "Pistola",
+   "operators": [
+    "Gridlock",
+    "Sens",
+    "Mozzie"
+   ]
+  },
+  {
+   "name": "Tacit .45",
+   "category": "Pistola",
+   "operators": [
+    "Solid Snake"
+   ]
+  },
+  {
+   "name": "USP40",
+   "category": "Pistola",
+   "operators": [
+    "Jackal",
+    "Brava",
+    "Mira",
+    "Oryx"
+   ]
+  }
+ ]
+}

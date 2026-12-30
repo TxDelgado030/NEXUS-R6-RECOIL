@@ -1,0 +1,7 @@
+-r requirements.txt
+# Testes
+pytest>=8
+httpx>=0.27
+onnx>=1.16
+# Geração do executável
+pyinstaller>=6.10
