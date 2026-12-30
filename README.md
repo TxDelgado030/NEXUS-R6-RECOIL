@@ -1,8 +1,9 @@
 # NEXUS R6
 
-Aplicativo desktop para organizar perfis de armas do Rainbow Six Siege: valores X e Y, observações e uma biblioteca visual para reconhecer armas em imagens que você importa.
+Aplicativo desktop para organizar perfis de armas do Rainbow Six Siege: valores X e Y, utilizados para cheat de controle de recoil mexendo o mouse automaticamente na velocidade do denominador dos valores
+X e Y
 
-**O que ele não faz:** não lê a memória do jogo, não captura a tela, não controla mouse ou teclado e não aplica X e Y em lugar nenhum. Os valores são anotações suas. Projeto independente, sem vínculo com a Ubisoft.
+futuras atualizações: reconhecimento automático das armas no jogo e utilização dos valores para as respectivas armas 
 
 ## Rodar no Windows 10/11
 
